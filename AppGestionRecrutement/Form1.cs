@@ -3,10 +3,12 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Data.Entity;
 
 namespace AppGestionRecrutement
 {
@@ -15,11 +17,102 @@ namespace AppGestionRecrutement
         public Form1()
         {
             InitializeComponent();
+
+            LoadIcons();
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void LoadIcons()
+        {
+            try
+            {
+                var iconPath = Path.Combine(Application.StartupPath, "Icons");
+                if (Directory.Exists(iconPath))
+                {
+                    var lockIconPath = Path.Combine(iconPath, "lock_icon_130885.ico");
+                    var userIconPath = Path.Combine(iconPath, "communitysupport_users_people_6236.ico");
+
+                    if (File.Exists(lockIconPath))
+                    {
+                        this.imageL.Image = new Icon(lockIconPath).ToBitmap();
+                    }
+                    if (File.Exists(userIconPath))
+                    {
+                        this.imageU.Image = new Icon(userIconPath).ToBitmap();
+                    }
+                }
+            }
+            catch (Exception)
+            {
+            }
+        }
+
+        private async void button1_Click(object sender, EventArgs e)
         {
             Application.Exit();
+        }
+
+        private async void btnSeConnecter_Click(object sender, EventArgs e)
+        {
+            var identifiant = txtIdentifiant.Text?.Trim();
+            var motDePasse = txtMotDePasse.Text;
+
+            if (string.IsNullOrEmpty(identifiant) || string.IsNullOrEmpty(motDePasse))
+            {
+                this.Activate();
+                MessageBox.Show("Veuillez saisir l'identifiant et le mot de passe.", "Attention", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            btnSeConnecter.Enabled = false;
+
+            try
+            {
+                using (var ctx = new Model.BdRecrutementContext())
+                {
+                    var user = await ctx.utilisateurs
+                        .AsNoTracking()
+                        .FirstOrDefaultAsync(u => u.Identifiant == identifiant && u.MotDePasse == motDePasse);
+
+                    if (user != null)
+                    {
+                        MessageBox.Show($"Connexion réussie. Bienvenue {user.NomPrenom} !", "Succès", MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+                        var form2 = new Form2();
+                        form2.FormClosed += (s, args) => Application.Exit();
+                        form2.Show();
+                        this.Close();
+                    }
+                    else
+                    {
+                        this.Activate();
+                        MessageBox.Show("Identifiant ou mot de passe incorrect.", "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                this.Activate();
+                MessageBox.Show("Erreur lors de la connexion à la base de données : " + ex.Message, "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+            finally
+            {
+                btnSeConnecter.Enabled = true;
+            }
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void txtMotDePasse_TextChanged(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void txtIdentifiant_TextChanged(object sender, EventArgs e)
+        {
+            
         }
     }
 }
