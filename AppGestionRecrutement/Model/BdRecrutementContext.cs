@@ -15,8 +15,8 @@ namespace AppGestionRecrutement.Model
 
         public DbSet<Utilisateur> utilisateurs { get; set; }
 
-        public DbSet<Manager> managers { get; set; }
-
         public DbSet<DemandeRecrutement> demandesRecrutement { get; set; }
+
+        public DbSet<OffreEmploi> offresEmploi { get; set; }
     }
 }

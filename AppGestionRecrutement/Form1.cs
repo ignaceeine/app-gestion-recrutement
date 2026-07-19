@@ -75,12 +75,19 @@ namespace AppGestionRecrutement
 
                     if (user != null)
                     {
+                        if (!user.EstActif)
+                        {
+                            this.Activate();
+                            MessageBox.Show("Ce compte a été désactivé, contactez un administrateur.", "Compte désactivé", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            return;
+                        }
+
                         MessageBox.Show($"Connexion réussie. Bienvenue {user.NomPrenom} !", "Succès", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-                        var form2 = new Form2();
-                        form2.FormClosed += (s, args) => Application.Exit();
+                        var form2 = new Form2(user);
+                        this.Hide();
+                        form2.FormClosed += (s, args) => this.Close();
                         form2.Show();
-                        this.Close();
                     }
                     else
                     {

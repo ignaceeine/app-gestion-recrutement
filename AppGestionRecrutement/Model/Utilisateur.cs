@@ -16,5 +16,10 @@ namespace AppGestionRecrutement.Model
         [MaxLength(255)]
         public string MotDePasse { get; set; }
 
+        [Required]
+        public Role Role { get; set; }
+
+        public bool EstActif { get; set; } = true;
+
     }
 }
