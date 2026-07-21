@@ -99,7 +99,7 @@ namespace AppGestionRecrutement
             catch (Exception ex)
             {
                 this.Activate();
-                MessageBox.Show("Erreur lors de la connexion à la base de données : " + ex.Message, "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Erreur lors de la connexion à la base de données : " + ex.ToString(), "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
             finally
             {

@@ -187,5 +187,10 @@ namespace AppGestionRecrutement
                 MessageBox.Show("Erreur lors de l'archivage : " + ex.Message, "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+
+        private void btnDeconnexion_Click(object sender, EventArgs e)
+        {
+            SessionManager.Deconnecter(this);
+        }
     }
 }

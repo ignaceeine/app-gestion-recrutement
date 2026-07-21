@@ -117,5 +117,11 @@ namespace AppGestionRecrutement
                 MessageBox.Show("Erreur lors de la modification du statut : " + ex.Message, "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+
+        private void btnDeconnexion_Click(object sender, EventArgs e)
+        {
+            SessionManager.Deconnecter(this);
+        }
     }
+    
 }

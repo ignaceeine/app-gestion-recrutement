@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Linq;
 using System.Windows.Forms;
 using AppGestionRecrutement.Model;
 
@@ -23,6 +24,40 @@ namespace AppGestionRecrutement
             btnDemandeCreer.Visible = _utilisateurConnecte.Role == Role.ResponsableDeService;
             btnDemandesListe.Visible = _utilisateurConnecte.Role == Role.DirectionRH;
             btnUtilisateursListe.Visible = _utilisateurConnecte.Role == Role.Administrateur;
+
+            // Liste des demandes, uniquement pour le Responsable de Service
+            dgvMesDemandes.Visible = _utilisateurConnecte.Role == Role.ResponsableDeService;
+
+            if (_utilisateurConnecte.Role == Role.ResponsableDeService)
+            {
+                ChargerMesDemandes();
+            }
+        }
+
+        private void ChargerMesDemandes()
+        {
+            try
+            {
+                using (var context = new BdRecrutementContext())
+                {
+                    var mesDemandes = context.demandesRecrutement
+                        .Where(d => d.IdResponsable == _utilisateurConnecte.Id)
+                        .OrderByDescending(d => d.DateDemande)
+                        .Select(d => new
+                        {
+                            Objet = d.Objet,
+                            Date = d.DateDemande,
+                            Statut = d.Statut.ToString()
+                        })
+                        .ToList();
+
+                    dgvMesDemandes.DataSource = mesDemandes;
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Erreur lors du chargement des demandes : " + ex.Message, "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
 
         private void btnOffresListe_Click(object sender, EventArgs e)
@@ -44,6 +79,9 @@ namespace AppGestionRecrutement
             {
                 var demandeForm = new FormDemandeCreer(_utilisateurConnecte);
                 demandeForm.ShowDialog();
+
+                // Rafraîchir la liste après fermeture du formulaire de création
+                ChargerMesDemandes();
             }
             catch (Exception ex)
             {

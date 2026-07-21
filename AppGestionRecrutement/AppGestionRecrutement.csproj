@@ -200,9 +200,25 @@
       <DependentUpon>FormRapportDemandes.cs</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SessionManager.cs" />
     <Compile Include="SqlServerTypes\Loader.cs" />
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDemandeCreer.resx">
+      <DependentUpon>FormDemandeCreer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDemandesListe.resx">
+      <DependentUpon>FormDemandesListe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormOffresListe.resx">
+      <DependentUpon>FormOffresListe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUtilisateursListe.resx">
+      <DependentUpon>FormUtilisateursListe.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

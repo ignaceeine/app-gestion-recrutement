@@ -5,6 +5,7 @@ using System.Data;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
+using System.Data.Entity;
 using AppGestionRecrutement.Model;
 
 namespace AppGestionRecrutement
@@ -37,7 +38,7 @@ namespace AppGestionRecrutement
         {
             using (var db = new BdRecrutementContext())
             {
-                IQueryable<DemandeRecrutement> query = db.demandesRecrutement;
+                IQueryable<DemandeRecrutement> query = db.demandesRecrutement.Include(d => d.Responsable);
 
                 if (cmbStatut.SelectedIndex > 0)
                 {
@@ -162,6 +163,11 @@ namespace AppGestionRecrutement
                     btnRejeter.Enabled = false;
                 }
             }
+        }
+
+        private void btnDeconnexion_Click(object sender, EventArgs e)
+        {
+            SessionManager.Deconnecter(this);
         }
     }
 }
