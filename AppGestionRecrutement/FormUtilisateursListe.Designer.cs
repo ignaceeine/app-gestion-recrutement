@@ -33,7 +33,7 @@ namespace AppGestionRecrutement
             | System.Windows.Forms.AnchorStyles.Right)));
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dataGridView1.Location = new System.Drawing.Point(16, 50);
-            this.dataGridView1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.dataGridView1.Margin = new System.Windows.Forms.Padding(4);
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.RowHeadersWidth = 51;
             this.dataGridView1.Size = new System.Drawing.Size(965, 483);
@@ -46,7 +46,7 @@ namespace AppGestionRecrutement
             this.btnAjouter.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAjouter.ForeColor = System.Drawing.Color.Black;
             this.btnAjouter.Location = new System.Drawing.Point(16, 15);
-            this.btnAjouter.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnAjouter.Margin = new System.Windows.Forms.Padding(4);
             this.btnAjouter.Name = "btnAjouter";
             this.btnAjouter.Size = new System.Drawing.Size(133, 28);
             this.btnAjouter.TabIndex = 1;
@@ -62,7 +62,7 @@ namespace AppGestionRecrutement
             this.btnModifier.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnModifier.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(60)))), ((int)(((byte)(60)))));
             this.btnModifier.Location = new System.Drawing.Point(157, 15);
-            this.btnModifier.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnModifier.Margin = new System.Windows.Forms.Padding(4);
             this.btnModifier.Name = "btnModifier";
             this.btnModifier.Size = new System.Drawing.Size(133, 28);
             this.btnModifier.TabIndex = 2;
@@ -78,7 +78,7 @@ namespace AppGestionRecrutement
             this.btnActiverDesactiver.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnActiverDesactiver.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(60)))), ((int)(((byte)(60)))));
             this.btnActiverDesactiver.Location = new System.Drawing.Point(299, 15);
-            this.btnActiverDesactiver.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnActiverDesactiver.Margin = new System.Windows.Forms.Padding(4);
             this.btnActiverDesactiver.Name = "btnActiverDesactiver";
             this.btnActiverDesactiver.Size = new System.Drawing.Size(160, 28);
             this.btnActiverDesactiver.TabIndex = 3;
@@ -88,9 +88,9 @@ namespace AppGestionRecrutement
             // 
             // btnDeconnexion
             // 
-            this.btnDeconnexion.Location = new System.Drawing.Point(824, 20);
+            this.btnDeconnexion.Location = new System.Drawing.Point(824, 12);
             this.btnDeconnexion.Name = "btnDeconnexion";
-            this.btnDeconnexion.Size = new System.Drawing.Size(157, 23);
+            this.btnDeconnexion.Size = new System.Drawing.Size(157, 31);
             this.btnDeconnexion.TabIndex = 4;
             this.btnDeconnexion.Text = "Déconnexion";
             this.btnDeconnexion.UseVisualStyleBackColor = true;
@@ -108,7 +108,7 @@ namespace AppGestionRecrutement
             this.Controls.Add(this.btnModifier);
             this.Controls.Add(this.btnAjouter);
             this.Controls.Add(this.dataGridView1);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "FormUtilisateursListe";
             this.Text = "Gestion des utilisateurs";
             this.Load += new System.EventHandler(this.FormUtilisateursListe_Load);

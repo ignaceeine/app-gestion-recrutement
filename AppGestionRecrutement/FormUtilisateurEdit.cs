@@ -19,7 +19,7 @@ namespace AppGestionRecrutement
             _idUtilisateur = null;
             _utilisateur = new Utilisateur
             {
-                Role = Role.Candidat,
+                Role = Role.Recruteur,
                 EstActif = true
             };
             InitializeComponent();

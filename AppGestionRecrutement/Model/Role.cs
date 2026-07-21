@@ -11,7 +11,6 @@ namespace AppGestionRecrutement.Model
         Administrateur,
         ResponsableDeService,
         Recruteur,
-        DirectionRH,
-        Candidat
+        DirectionRH
     }
 }

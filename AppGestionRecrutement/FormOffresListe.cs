@@ -34,14 +34,7 @@ namespace AppGestionRecrutement
 
         private void AppliquerDroits()
         {
-            // TODO : plus tard, un recruteur ne devrait voir/modifier que ses propres offres, à discuter
-            if (_utilisateurConnecte.Role == Role.Candidat)
-            {
-                btnNouvelleOffre.Enabled = false;
-                btnModifier.Enabled = false;
-                btnPublier.Enabled = false;
-                btnArchiver.Enabled = false;
-            }
+           
         }
 
         private void ChargerOffres()
