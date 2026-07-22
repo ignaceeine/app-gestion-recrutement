@@ -82,8 +82,6 @@ namespace AppGestionRecrutement
                             return;
                         }
 
-                        MessageBox.Show($"Connexion réussie. Bienvenue {user.NomPrenom} !", "Succès", MessageBoxButtons.OK, MessageBoxIcon.Information);
-
                         var form2 = new Form2(user);
                         this.Hide();
                         form2.FormClosed += (s, args) => this.Close();
