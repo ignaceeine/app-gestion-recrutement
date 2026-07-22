@@ -1,5 +1,6 @@
 ﻿namespace AppGestionRecrutement.Migrations
 {
+    using MySql.Data.EntityFramework;
     using System;
     using System.Data.Entity;
     using System.Data.Entity.Migrations;
@@ -11,6 +12,7 @@
         {
             AutomaticMigrationsEnabled = true;
             AutomaticMigrationDataLossAllowed = false;
+            SetSqlGenerator("MySql.Data.MySqlClient", new MySqlMigrationSqlGenerator());
         }
 
         protected override void Seed(AppGestionRecrutement.Model.BdRecrutementContext context)
