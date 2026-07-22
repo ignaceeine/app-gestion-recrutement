@@ -131,13 +131,18 @@ namespace AppGestionRecrutement
             this.dgvMesDemandes.TabIndex = 6;
             // 
             // btnDeconnexion
-            // 
+            //
+            this.btnDeconnexion.BackColor = System.Drawing.Color.White;
+            this.btnDeconnexion.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(218)))), ((int)(((byte)(165)))), ((int)(((byte)(32)))));
+            this.btnDeconnexion.FlatAppearance.BorderSize = 2;
+            this.btnDeconnexion.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnDeconnexion.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(60)))), ((int)(((byte)(60)))));
             this.btnDeconnexion.Location = new System.Drawing.Point(827, 447);
             this.btnDeconnexion.Name = "btnDeconnexion";
             this.btnDeconnexion.Size = new System.Drawing.Size(200, 32);
             this.btnDeconnexion.TabIndex = 7;
             this.btnDeconnexion.Text = "Déconnexion";
-            this.btnDeconnexion.UseVisualStyleBackColor = true;
+            this.btnDeconnexion.UseVisualStyleBackColor = false;
             this.btnDeconnexion.Click += new System.EventHandler(this.btnDeconnexion_Click);
             // 
             // Form2
