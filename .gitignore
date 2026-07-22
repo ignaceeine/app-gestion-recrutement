@@ -482,3 +482,8 @@ $RECYCLE.BIN/
 *.swp
 
 [Cc]onnections.config
+AppGestionRecrutement/App.config
+
+# Fichiers spécifiques au projet
+AppGestionRecrutement.zip
+/query

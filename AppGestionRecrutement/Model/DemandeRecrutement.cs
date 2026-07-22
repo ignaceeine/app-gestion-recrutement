@@ -8,6 +8,13 @@ using System.Threading.Tasks;
 
 namespace AppGestionRecrutement.Model
 {
+    public enum StatutDemande
+    {
+        EnAttente,
+        Approuvee,
+        Rejetee
+    }
+
     public class DemandeRecrutement
     {
         [Key]
@@ -22,12 +29,12 @@ namespace AppGestionRecrutement.Model
         [MaxLength(3000), Required]
         public string Justification { get; set; }
 
-        [MaxLength(20)]
-        public string Statut { get; set; }
+        [Required]
+        public StatutDemande Statut { get; set; }
 
-        public int IdManager { get; set; }
+        public int IdResponsable { get; set; }
 
-        [ForeignKey("IdManager")]
-        public Manager Manager { get; set; }
+        [ForeignKey("IdResponsable")]
+        public Utilisateur Responsable { get; set; }
     }
 }
