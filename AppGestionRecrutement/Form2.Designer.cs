@@ -37,6 +37,7 @@ namespace AppGestionRecrutement
             this.btnDemandesListe = new System.Windows.Forms.Button();
             this.btnUtilisateursListe = new System.Windows.Forms.Button();
             this.dgvMesDemandes = new System.Windows.Forms.DataGridView();
+            this.btnDeconnexion = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dgvMesDemandes)).BeginInit();
             this.SuspendLayout();
             // 
@@ -129,6 +130,16 @@ namespace AppGestionRecrutement
             this.dgvMesDemandes.Size = new System.Drawing.Size(742, 257);
             this.dgvMesDemandes.TabIndex = 6;
             // 
+            // btnDeconnexion
+            // 
+            this.btnDeconnexion.Location = new System.Drawing.Point(827, 447);
+            this.btnDeconnexion.Name = "btnDeconnexion";
+            this.btnDeconnexion.Size = new System.Drawing.Size(200, 32);
+            this.btnDeconnexion.TabIndex = 7;
+            this.btnDeconnexion.Text = "Déconnexion";
+            this.btnDeconnexion.UseVisualStyleBackColor = true;
+            this.btnDeconnexion.Click += new System.EventHandler(this.btnDeconnexion_Click);
+            // 
             // Form2
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -136,6 +147,7 @@ namespace AppGestionRecrutement
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(1045, 505);
             this.ControlBox = false;
+            this.Controls.Add(this.btnDeconnexion);
             this.Controls.Add(this.dgvMesDemandes);
             this.Controls.Add(this.btnUtilisateursListe);
             this.Controls.Add(this.btnDemandesListe);
@@ -160,5 +172,6 @@ namespace AppGestionRecrutement
         private System.Windows.Forms.Button btnDemandesListe;
         private System.Windows.Forms.Button btnUtilisateursListe;
         private System.Windows.Forms.DataGridView dgvMesDemandes;
+        private System.Windows.Forms.Button btnDeconnexion;
     }
 }

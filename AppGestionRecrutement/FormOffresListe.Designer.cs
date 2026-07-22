@@ -25,7 +25,6 @@ namespace AppGestionRecrutement
             this.btnModifier = new System.Windows.Forms.Button();
             this.btnPublier = new System.Windows.Forms.Button();
             this.btnArchiver = new System.Windows.Forms.Button();
-            this.btnDeconnexion = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -137,24 +136,13 @@ namespace AppGestionRecrutement
             this.btnArchiver.UseVisualStyleBackColor = false;
             this.btnArchiver.Click += new System.EventHandler(this.btnArchiver_Click);
             // 
-            // btnDeconnexion
-            // 
-            this.btnDeconnexion.Location = new System.Drawing.Point(918, 15);
-            this.btnDeconnexion.Name = "btnDeconnexion";
-            this.btnDeconnexion.Size = new System.Drawing.Size(111, 28);
-            this.btnDeconnexion.TabIndex = 7;
-            this.btnDeconnexion.Text = "Déconnexion";
-            this.btnDeconnexion.UseVisualStyleBackColor = true;
-            this.btnDeconnexion.Click += new System.EventHandler(this.btnDeconnexion_Click);
-            // 
+          
             // FormOffresListe
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(1045, 505);
-            this.ControlBox = false;
-            this.Controls.Add(this.btnDeconnexion);
             this.Controls.Add(this.btnArchiver);
             this.Controls.Add(this.btnPublier);
             this.Controls.Add(this.btnModifier);
@@ -178,6 +166,6 @@ namespace AppGestionRecrutement
         private System.Windows.Forms.Button btnModifier;
         private System.Windows.Forms.Button btnPublier;
         private System.Windows.Forms.Button btnArchiver;
-        private Button btnDeconnexion;
+      
     }
 }

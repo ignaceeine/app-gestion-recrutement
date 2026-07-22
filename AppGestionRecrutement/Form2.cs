@@ -114,5 +114,10 @@ namespace AppGestionRecrutement
                 MessageBox.Show("Erreur lors de l'ouverture de la gestion des utilisateurs : " + ex.Message, "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+
+        private void btnDeconnexion_Click(object sender, EventArgs e)
+        {
+            SessionManager.Deconnecter(this);
+        }
     }
 }

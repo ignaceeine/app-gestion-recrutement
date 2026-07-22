@@ -97,15 +97,7 @@ namespace AppGestionRecrutement
             this.btnAnnuler.UseVisualStyleBackColor = false;
             this.btnAnnuler.Click += new System.EventHandler(this.btnAnnuler_Click);
             // 
-            // btnDeconnexion
-            // 
-            this.btnDeconnexion.Location = new System.Drawing.Point(450, 222);
-            this.btnDeconnexion.Name = "btnDeconnexion";
-            this.btnDeconnexion.Size = new System.Drawing.Size(99, 28);
-            this.btnDeconnexion.TabIndex = 6;
-            this.btnDeconnexion.Text = "Déconnexion";
-            this.btnDeconnexion.UseVisualStyleBackColor = true;
-            this.btnDeconnexion.Click += new System.EventHandler(this.btnDeconnexion_Click);
+            
             // 
             // FormDemandeCreer
             // 
@@ -113,8 +105,6 @@ namespace AppGestionRecrutement
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(599, 265);
-            this.ControlBox = false;
-            this.Controls.Add(this.btnDeconnexion);
             this.Controls.Add(this.btnAnnuler);
             this.Controls.Add(this.btnEnvoyer);
             this.Controls.Add(this.txtJustification);

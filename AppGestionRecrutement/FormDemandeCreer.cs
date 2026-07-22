@@ -64,9 +64,6 @@ namespace AppGestionRecrutement
             this.Close();
         }
 
-        private void btnDeconnexion_Click(object sender, EventArgs e)
-        {
-            SessionManager.Deconnecter(this);
-        }
+       
     }
 }

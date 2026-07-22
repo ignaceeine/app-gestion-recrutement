@@ -24,7 +24,6 @@ namespace AppGestionRecrutement
             this.btnRapport = new System.Windows.Forms.Button();
             this.btnApprouver = new System.Windows.Forms.Button();
             this.btnRejeter = new System.Windows.Forms.Button();
-            this.btnDeconnexion = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -111,15 +110,7 @@ namespace AppGestionRecrutement
             this.btnRejeter.UseVisualStyleBackColor = false;
             this.btnRejeter.Click += new System.EventHandler(this.btnRejeter_Click);
             // 
-            // btnDeconnexion
-            // 
-            this.btnDeconnexion.Location = new System.Drawing.Point(899, 15);
-            this.btnDeconnexion.Name = "btnDeconnexion";
-            this.btnDeconnexion.Size = new System.Drawing.Size(130, 28);
-            this.btnDeconnexion.TabIndex = 6;
-            this.btnDeconnexion.Text = "Déconnexion";
-            this.btnDeconnexion.UseVisualStyleBackColor = true;
-            this.btnDeconnexion.Click += new System.EventHandler(this.btnDeconnexion_Click);
+          
             // 
             // FormDemandesListe
             // 
@@ -127,8 +118,6 @@ namespace AppGestionRecrutement
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(1045, 505);
-            this.ControlBox = false;
-            this.Controls.Add(this.btnDeconnexion);
             this.Controls.Add(this.btnRejeter);
             this.Controls.Add(this.btnApprouver);
             this.Controls.Add(this.btnRapport);
@@ -151,6 +140,6 @@ namespace AppGestionRecrutement
         private System.Windows.Forms.Button btnRapport;
         private System.Windows.Forms.Button btnApprouver;
         private System.Windows.Forms.Button btnRejeter;
-        private Button btnDeconnexion;
+       
     }
 }

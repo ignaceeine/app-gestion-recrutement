@@ -22,7 +22,6 @@ namespace AppGestionRecrutement
             this.btnAjouter = new System.Windows.Forms.Button();
             this.btnModifier = new System.Windows.Forms.Button();
             this.btnActiverDesactiver = new System.Windows.Forms.Button();
-            this.btnDeconnexion = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -86,24 +85,13 @@ namespace AppGestionRecrutement
             this.btnActiverDesactiver.UseVisualStyleBackColor = false;
             this.btnActiverDesactiver.Click += new System.EventHandler(this.btnActiverDesactiver_Click);
             // 
-            // btnDeconnexion
-            // 
-            this.btnDeconnexion.Location = new System.Drawing.Point(824, 12);
-            this.btnDeconnexion.Name = "btnDeconnexion";
-            this.btnDeconnexion.Size = new System.Drawing.Size(157, 31);
-            this.btnDeconnexion.TabIndex = 4;
-            this.btnDeconnexion.Text = "Déconnexion";
-            this.btnDeconnexion.UseVisualStyleBackColor = true;
-            this.btnDeconnexion.Click += new System.EventHandler(this.btnDeconnexion_Click);
-            // 
+           
             // FormUtilisateursListe
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(997, 549);
-            this.ControlBox = false;
-            this.Controls.Add(this.btnDeconnexion);
             this.Controls.Add(this.btnActiverDesactiver);
             this.Controls.Add(this.btnModifier);
             this.Controls.Add(this.btnAjouter);
@@ -121,6 +109,6 @@ namespace AppGestionRecrutement
         private System.Windows.Forms.Button btnAjouter;
         private System.Windows.Forms.Button btnModifier;
         private System.Windows.Forms.Button btnActiverDesactiver;
-        private Button btnDeconnexion;
+       
     }
 }
