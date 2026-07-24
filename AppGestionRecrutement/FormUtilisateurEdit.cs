@@ -6,6 +6,7 @@ using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
 using AppGestionRecrutement.Model;
+using AppGestionRecrutement.Utils;
 
 namespace AppGestionRecrutement
 {
@@ -50,7 +51,8 @@ namespace AppGestionRecrutement
                             txtEmail.Text = _utilisateur.Email;
                             dtpDateNaissance.Value = _utilisateur.DateNaissance;
                             txtIdentifiant.Text = _utilisateur.Identifiant;
-                            txtMotDePasse.Text = _utilisateur.MotDePasse;
+                            txtMotDePasse.Text = String.Empty;
+                            //txtMotDePasse.Text = _utilisateur.MotDePasse;
                             cmbRole.SelectedItem = _utilisateur.Role;
                             chkEstActif.Checked = _utilisateur.EstActif;
                         }
@@ -65,6 +67,8 @@ namespace AppGestionRecrutement
 
         private void btnEnregistrer_Click(object sender, EventArgs e)
         {
+            bool isCreation = !_idUtilisateur.HasValue;
+
             try
             {
                 if (string.IsNullOrWhiteSpace(txtNomPrenom.Text) || string.IsNullOrWhiteSpace(txtEmail.Text) ||
@@ -79,7 +83,12 @@ namespace AppGestionRecrutement
                 _utilisateur.Email = txtEmail.Text.Trim();
                 _utilisateur.DateNaissance = dtpDateNaissance.Value;
                 _utilisateur.Identifiant = txtIdentifiant.Text.Trim();
-                _utilisateur.MotDePasse = txtMotDePasse.Text.Trim();
+                if (!string.IsNullOrWhiteSpace(txtMotDePasse.Text))
+                {
+                    // Si un nouveau mot de passe est saisi (création ou modification) on le hache
+                    _utilisateur.MotDePasse = CryptApp.HashPassword(txtMotDePasse.Text.Trim());
+                }
+                //_utilisateur.MotDePasse = txtMotDePasse.Text.Trim();
                 _utilisateur.Role = (Role)cmbRole.SelectedItem;
                 _utilisateur.EstActif = chkEstActif.Checked;
 

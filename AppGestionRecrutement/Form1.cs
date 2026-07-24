@@ -9,6 +9,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Data.Entity;
+using AppGestionRecrutement.Utils;
 
 namespace AppGestionRecrutement
 {
@@ -71,9 +72,9 @@ namespace AppGestionRecrutement
                 {
                     var user = await ctx.utilisateurs
                         .AsNoTracking()
-                        .FirstOrDefaultAsync(u => u.Identifiant == identifiant && u.MotDePasse == motDePasse);
+                        .FirstOrDefaultAsync(u => u.Identifiant == identifiant);
 
-                    if (user != null)
+                    if (user != null && CryptApp.VerifyPassword(motDePasse, user.MotDePasse))
                     {
                         if (!user.EstActif)
                         {
