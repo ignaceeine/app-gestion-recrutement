@@ -21,5 +21,15 @@ namespace AppGestionRecrutement.Model
 
         public bool EstActif { get; set; } = true;
 
+
+        // Nouveau : forcer le changement de mot de passe à la 1ère connexion
+        public bool DoitChangerMotDePasse { get; set; } = true;
+
+        // Nouveau : pour le flux "mot de passe oublié"
+        [MaxLength(10)]
+        public string OtpCode { get; set; }
+
+        public DateTime? OtpExpiration { get; set; }
+
     }
 }

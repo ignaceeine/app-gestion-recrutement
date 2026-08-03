@@ -29,36 +29,37 @@
             this.txtMotDePasse = new System.Windows.Forms.TextBox();
             this.button1 = new System.Windows.Forms.Button();
             this.btnSeConnecter = new System.Windows.Forms.Button();
+            this.lnkMotDePasseOublie = new System.Windows.Forms.LinkLabel();
             ((System.ComponentModel.ISupportInitialize)(this.imageU)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.imageL)).BeginInit();
             this.SuspendLayout();
             // 
             // imageU
             // 
-            this.imageU.Location = new System.Drawing.Point(45, 122);
-            this.imageU.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.imageU.Location = new System.Drawing.Point(60, 150);
+            this.imageU.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.imageU.Name = "imageU";
-            this.imageU.Size = new System.Drawing.Size(98, 106);
+            this.imageU.Size = new System.Drawing.Size(131, 130);
             this.imageU.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.imageU.TabIndex = 7;
             this.imageU.TabStop = false;
             // 
             // imageL
             // 
-            this.imageL.Location = new System.Drawing.Point(320, 28);
-            this.imageL.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.imageL.Location = new System.Drawing.Point(427, 34);
+            this.imageL.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.imageL.Name = "imageL";
-            this.imageL.Size = new System.Drawing.Size(52, 57);
+            this.imageL.Size = new System.Drawing.Size(69, 70);
             this.imageL.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.imageL.TabIndex = 8;
             this.imageL.TabStop = false;
             // 
             // txtIdentifiant
             // 
-            this.txtIdentifiant.Location = new System.Drawing.Point(225, 134);
-            this.txtIdentifiant.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtIdentifiant.Location = new System.Drawing.Point(300, 165);
+            this.txtIdentifiant.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtIdentifiant.Name = "txtIdentifiant";
-            this.txtIdentifiant.Size = new System.Drawing.Size(245, 20);
+            this.txtIdentifiant.Size = new System.Drawing.Size(325, 22);
             this.txtIdentifiant.TabIndex = 1;
             this.txtIdentifiant.TextChanged += new System.EventHandler(this.txtIdentifiant_TextChanged);
             // 
@@ -66,10 +67,9 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(225, 110);
-            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label1.Location = new System.Drawing.Point(300, 135);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(84, 19);
+            this.label1.Size = new System.Drawing.Size(104, 24);
             this.label1.TabIndex = 2;
             this.label1.Text = "Identifiant";
             this.label1.Click += new System.EventHandler(this.label1_Click);
@@ -78,19 +78,18 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(225, 171);
-            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label2.Location = new System.Drawing.Point(300, 210);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(110, 19);
+            this.label2.Size = new System.Drawing.Size(137, 24);
             this.label2.TabIndex = 3;
             this.label2.Text = "Mot de passe";
             // 
             // txtMotDePasse
             // 
-            this.txtMotDePasse.Location = new System.Drawing.Point(225, 195);
-            this.txtMotDePasse.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtMotDePasse.Location = new System.Drawing.Point(300, 240);
+            this.txtMotDePasse.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtMotDePasse.Name = "txtMotDePasse";
-            this.txtMotDePasse.Size = new System.Drawing.Size(245, 20);
+            this.txtMotDePasse.Size = new System.Drawing.Size(325, 22);
             this.txtMotDePasse.TabIndex = 4;
             this.txtMotDePasse.UseSystemPasswordChar = true;
             this.txtMotDePasse.TextChanged += new System.EventHandler(this.txtMotDePasse_TextChanged);
@@ -103,10 +102,10 @@
             this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button1.Font = new System.Drawing.Font("Arial", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(60)))), ((int)(((byte)(60)))));
-            this.button1.Location = new System.Drawing.Point(225, 260);
-            this.button1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.button1.Location = new System.Drawing.Point(300, 320);
+            this.button1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(112, 32);
+            this.button1.Size = new System.Drawing.Size(149, 39);
             this.button1.TabIndex = 5;
             this.button1.Text = "&Quitter";
             this.button1.UseVisualStyleBackColor = false;
@@ -119,22 +118,34 @@
             this.btnSeConnecter.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSeConnecter.Font = new System.Drawing.Font("Arial", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSeConnecter.ForeColor = System.Drawing.Color.Black;
-            this.btnSeConnecter.Location = new System.Drawing.Point(352, 260);
-            this.btnSeConnecter.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnSeConnecter.Location = new System.Drawing.Point(469, 320);
+            this.btnSeConnecter.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnSeConnecter.Name = "btnSeConnecter";
-            this.btnSeConnecter.Size = new System.Drawing.Size(116, 32);
+            this.btnSeConnecter.Size = new System.Drawing.Size(155, 39);
             this.btnSeConnecter.TabIndex = 6;
             this.btnSeConnecter.Text = "Se connecter";
             this.btnSeConnecter.UseVisualStyleBackColor = false;
-            this.btnSeConnecter.Click += new System.EventHandler(this.btnSeConnecter_Click); // Ajout de cette ligne
+            this.btnSeConnecter.Click += new System.EventHandler(this.btnSeConnecter_Click);
+            // 
+            // lnkMotDePasseOublie
+            // 
+            this.lnkMotDePasseOublie.AutoSize = true;
+            this.lnkMotDePasseOublie.Location = new System.Drawing.Point(495, 394);
+            this.lnkMotDePasseOublie.Name = "lnkMotDePasseOublie";
+            this.lnkMotDePasseOublie.Size = new System.Drawing.Size(139, 16);
+            this.lnkMotDePasseOublie.TabIndex = 9;
+            this.lnkMotDePasseOublie.TabStop = true;
+            this.lnkMotDePasseOublie.Text = "Mot de passe oublié ?";
+            this.lnkMotDePasseOublie.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.lnkMotDePasseOublie_LinkClicked);
             // 
             // Form1
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(549, 332);
+            this.ClientSize = new System.Drawing.Size(825, 479);
             this.ControlBox = false;
+            this.Controls.Add(this.lnkMotDePasseOublie);
             this.Controls.Add(this.imageL);
             this.Controls.Add(this.imageU);
             this.Controls.Add(this.btnSeConnecter);
@@ -143,13 +154,14 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.txtIdentifiant);
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "Form1";
             this.Text = "Connexion";
             ((System.ComponentModel.ISupportInitialize)(this.imageU)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.imageL)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
+
         }
 
         #endregion
@@ -162,5 +174,6 @@
         private System.Windows.Forms.TextBox txtMotDePasse;
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Button btnSeConnecter;
+        private System.Windows.Forms.LinkLabel lnkMotDePasseOublie;
     }
 }

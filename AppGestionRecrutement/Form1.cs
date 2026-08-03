@@ -11,6 +11,7 @@ using System.Windows.Forms;
 using System.Data.Entity;
 using AppGestionRecrutement.Utils;
 
+
 namespace AppGestionRecrutement
 {
     public partial class Form1 : Form
@@ -83,6 +84,15 @@ namespace AppGestionRecrutement
                             return;
                         }
 
+                        if (user.DoitChangerMotDePasse)
+                        {
+                            var formChangement = new FormChangerMotDePasse(user, estObligatoire: true);
+                            if (formChangement.ShowDialog() != DialogResult.OK)
+                            {
+                                return;
+                            }
+                        }
+
                         var form2 = new Form2(user);
                         this.Hide();
                         form2.FormClosed += (s, args) => this.Close();
@@ -119,6 +129,13 @@ namespace AppGestionRecrutement
         private void txtIdentifiant_TextChanged(object sender, EventArgs e)
         {
             
+        }
+
+        
+        private void lnkMotDePasseOublie_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            var formOublie = new FormMotDePasseOublie();
+            formOublie.ShowDialog();
         }
     }
 }

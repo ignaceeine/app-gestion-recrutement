@@ -65,7 +65,9 @@ namespace AppGestionRecrutement
             try
             {
                 var offresForm = new FormOffresListe(_utilisateurConnecte);
-                offresForm.ShowDialog();
+                offresForm.MdiParent = this;
+                offresForm.WindowState = FormWindowState.Maximized;
+                offresForm.Show();
             }
             catch (Exception ex)
             {
@@ -77,11 +79,17 @@ namespace AppGestionRecrutement
         {
             try
             {
-                var demandeForm = new FormDemandeCreer(_utilisateurConnecte);
-                demandeForm.ShowDialog();
+                dgvMesDemandes.Visible = false; // masquer pendant la saisie
 
-                // Rafraîchir la liste après fermeture du formulaire de création
-                ChargerMesDemandes();
+                var demandeForm = new FormDemandeCreer(_utilisateurConnecte);
+                demandeForm.MdiParent = this;
+                demandeForm.WindowState = FormWindowState.Maximized;
+                demandeForm.FormClosed += (s, args) =>
+                {
+                    ChargerMesDemandes();
+                    dgvMesDemandes.Visible = true; // réafficher après fermeture
+                };
+                demandeForm.Show();
             }
             catch (Exception ex)
             {
@@ -94,7 +102,9 @@ namespace AppGestionRecrutement
             try
             {
                 var demandesForm = new FormDemandesListe(_utilisateurConnecte);
-                demandesForm.ShowDialog();
+                demandesForm.MdiParent = this;
+                demandesForm.WindowState = FormWindowState.Maximized;
+                demandesForm.Show();
             }
             catch (Exception ex)
             {
@@ -107,7 +117,9 @@ namespace AppGestionRecrutement
             try
             {
                 var utilisateursForm = new FormUtilisateursListe(_utilisateurConnecte);
-                utilisateursForm.ShowDialog();
+                utilisateursForm.MdiParent = this;
+                utilisateursForm.WindowState = FormWindowState.Maximized;
+                utilisateursForm.Show();
             }
             catch (Exception ex)
             {
