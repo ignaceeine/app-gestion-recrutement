@@ -35,7 +35,7 @@ namespace AppGestionRecrutement
             formLogin.Hide();
         }
 
-        public static void Deconnecter(Form formActuel)
+        public static void Deconnecter(Form formActuel, Form loginForm = null)
         {
             var confirmation = MessageBox.Show(
                 "Voulez-vous vraiment vous déconnecter ?",
@@ -48,8 +48,20 @@ namespace AppGestionRecrutement
             {
                 UtilisateurConnecte = null;
 
-                Form1 loginForm = new Form1();
-                loginForm.Show();
+                if (loginForm is Form1 form1)
+                {
+                    form1.SetLoggingOut(true);
+                }
+
+                if (loginForm != null)
+                {
+                    loginForm.Show();
+                }
+                else
+                {
+                    new Form1().Show();
+                }
+
                 formActuel.Close();
             }
         }

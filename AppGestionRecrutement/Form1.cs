@@ -16,11 +16,18 @@ namespace AppGestionRecrutement
 {
     public partial class Form1 : Form
     {
+        private bool _isLoggingOut;
+
         public Form1()
         {
             InitializeComponent();
 
             LoadIcons();
+        }
+
+        public void SetLoggingOut(bool isLoggingOut)
+        {
+            _isLoggingOut = isLoggingOut;
         }
 
         private void LoadIcons()
@@ -93,10 +100,17 @@ namespace AppGestionRecrutement
                             }
                         }
 
-                        var form2 = new Form2(user);
+                        var mdi = new frmMDI(user, this);
                         this.Hide();
-                        form2.FormClosed += (s, args) => this.Close();
-                        form2.Show();
+                        mdi.FormClosed += (s, args) =>
+                        {
+                            if (!_isLoggingOut)
+                            {
+                                this.Close();
+                            }
+                            _isLoggingOut = false;
+                        };
+                        mdi.Show();
                     }
                     else
                     {

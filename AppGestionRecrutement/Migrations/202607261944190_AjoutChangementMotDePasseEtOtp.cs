@@ -7,13 +7,16 @@
     {
         public override void Up()
         {
+            AddColumn("Personnes", "DoitChangerMotDePasse", c => c.Boolean(nullable: false, defaultValue: true));
+            AddColumn("Personnes", "OtpCode", c => c.String(maxLength: 10, unicode: false));
+            AddColumn("Personnes", "OtpExpiration", c => c.DateTime(nullable: true));
         }
         
         public override void Down()
         {
-            DropColumn("dbo.Personnes", "OtpExpiration");
-            DropColumn("dbo.Personnes", "OtpCode");
-            DropColumn("dbo.Personnes", "DoitChangerMotDePasse");
+            DropColumn("Personnes", "OtpExpiration");
+            DropColumn("Personnes", "OtpCode");
+            DropColumn("Personnes", "DoitChangerMotDePasse");
         }
     }
 }

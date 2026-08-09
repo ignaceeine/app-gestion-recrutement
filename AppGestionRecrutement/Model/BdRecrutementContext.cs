@@ -9,7 +9,7 @@ namespace AppGestionRecrutement.Model
 {
     public class BdRecrutementContext:DbContext
     {
-        public BdRecrutementContext():base("connBdRecrutement") { }
+        public BdRecrutementContext() : base("connBdRecrutement") { }
 
         public DbSet<Personne> personnes {  get; set; }
 

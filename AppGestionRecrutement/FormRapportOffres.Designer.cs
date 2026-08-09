@@ -1,12 +1,20 @@
 using System.ComponentModel;
 using System.Windows.Forms;
+using Microsoft.Reporting.WinForms;
 
 namespace AppGestionRecrutement
 {
     partial class FormRapportOffres
     {
-        private IContainer components = null;
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
 
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -16,9 +24,17 @@ namespace AppGestionRecrutement
             base.Dispose(disposing);
         }
 
+        private ReportViewer reportViewer1;
+        private System.Windows.Forms.ComboBox cmbStatut;
+        private System.Windows.Forms.Label label1;
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
         private void InitializeComponent()
         {
-            this.reportViewer1 = new Microsoft.Reporting.WinForms.ReportViewer();
+            this.reportViewer1 = new ReportViewer();
             this.cmbStatut = new System.Windows.Forms.ComboBox();
             this.label1 = new System.Windows.Forms.Label();
             this.SuspendLayout();
@@ -27,7 +43,6 @@ namespace AppGestionRecrutement
             // 
             this.reportViewer1.Location = new System.Drawing.Point(12, 41);
             this.reportViewer1.Name = "reportViewer1";
-            this.reportViewer1.ServerReport.BearerToken = null;
             this.reportViewer1.Size = new System.Drawing.Size(760, 397);
             this.reportViewer1.TabIndex = 0;
             // 
@@ -67,8 +82,5 @@ namespace AppGestionRecrutement
             this.PerformLayout();
         }
 
-        private Microsoft.Reporting.WinForms.ReportViewer reportViewer1;
-        private System.Windows.Forms.ComboBox cmbStatut;
-        private System.Windows.Forms.Label label1;
     }
 }

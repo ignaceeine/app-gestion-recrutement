@@ -13,10 +13,7 @@ namespace AppGestionRecrutement
 {
     public partial class FormRapportOffres : Form
     {
-        public FormRapportOffres()
-        {
-            InitializeComponent();
-        }
+        public FormRapportOffres() => InitializeComponent();
 
         private void FormRapportOffres_Load(object sender, EventArgs e)
         {

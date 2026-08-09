@@ -483,6 +483,7 @@ $RECYCLE.BIN/
 
 [Cc]onnections.config
 AppGestionRecrutement/App.config
+AppGestionRecrutement/Connections.config
 
 # Fichiers spécifiques au projet
 AppGestionRecrutement.zip

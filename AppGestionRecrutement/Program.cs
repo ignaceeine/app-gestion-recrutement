@@ -1,6 +1,8 @@
 ﻿using System;
+using System.Data.Entity;
 using System.Linq;
 using System.Windows.Forms;
+using AppGestionRecrutement.Migrations;
 using AppGestionRecrutement.Model;
 using AppGestionRecrutement.Utils;
 
@@ -17,6 +19,9 @@ namespace AppGestionRecrutement
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
 
+            Database.SetInitializer(
+                new MigrateDatabaseToLatestVersion<BdRecrutementContext, Configuration>());
+
             InitialiserAdmin();
 
             Application.Run(new Form1());
@@ -28,11 +33,11 @@ namespace AppGestionRecrutement
             {
                 using (var context = new BdRecrutementContext())
                 {
-                    bool adminExiste = context.utilisateurs.Any(u => u.Identifiant == "admin");
+                    var admin = context.utilisateurs.FirstOrDefault(u => u.Identifiant == "admin");
 
-                    if (!adminExiste)
+                    if (admin == null)
                     {
-                        var admin = new Utilisateur
+                        admin = new Utilisateur
                         {
                             NomPrenom = "Administrateur",
                             Tel = "770000000",
@@ -46,8 +51,13 @@ namespace AppGestionRecrutement
                         };
 
                         context.utilisateurs.Add(admin);
-                        context.SaveChanges();
                     }
+                    else if (!CryptApp.VerifyPassword("admin123", admin.MotDePasse))
+                    {
+                        admin.MotDePasse = CryptApp.HashPassword("admin123");
+                    }
+
+                    context.SaveChanges();
                 }
             }
             catch (Exception ex)

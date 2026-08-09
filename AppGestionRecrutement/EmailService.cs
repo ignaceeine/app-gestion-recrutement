@@ -1,6 +1,8 @@
-﻿using MailKit.Net.Smtp;
+﻿using System;
+using MailKit.Net.Smtp;
 using MailKit.Security;
 using MimeKit;
+using System.Configuration;
 
 namespace AppGestionRecrutement
 {
@@ -9,7 +11,8 @@ namespace AppGestionRecrutement
         private const string SmtpHost = "codeur.sn";
         private const int SmtpPort = 465;
         private const string SmtpUser = "noreply@codeur.sn";
-        private const string SmtpPassword = "k2Wz%7dAuI(gK9";
+        private static readonly string SmtpPassword = ConfigurationManager.AppSettings["SmtpPass"]
+            ?? throw new InvalidOperationException("SmtpPass n'est pas configuré dans App.config.");
         private const string FromAddress = "noreply@codeur.sn";
 
         public static void EnvoyerOtp(string emailDestinataire, string nomDestinataire, string otp)
@@ -36,4 +39,3 @@ namespace AppGestionRecrutement
         }
     }
 }
-

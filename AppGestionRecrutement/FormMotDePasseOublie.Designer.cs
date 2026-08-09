@@ -42,25 +42,30 @@
             // 
             // btnEnvoyerOtp
             // 
-            this.btnEnvoyerOtp.Location = new System.Drawing.Point(225, 91);
+            this.btnEnvoyerOtp.BackColor = System.Drawing.Color.White;
+            this.btnEnvoyerOtp.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(218)))), ((int)(((byte)(165)))), ((int)(((byte)(32)))));
+            this.btnEnvoyerOtp.FlatAppearance.BorderSize = 2;
+            this.btnEnvoyerOtp.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnEnvoyerOtp.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(60)))), ((int)(((byte)(60)))));
+            this.btnEnvoyerOtp.Location = new System.Drawing.Point(324, 130);
             this.btnEnvoyerOtp.Name = "btnEnvoyerOtp";
-            this.btnEnvoyerOtp.Size = new System.Drawing.Size(152, 23);
+            this.btnEnvoyerOtp.Size = new System.Drawing.Size(152, 30);
             this.btnEnvoyerOtp.TabIndex = 0;
             this.btnEnvoyerOtp.Text = "Envoyer le code";
-            this.btnEnvoyerOtp.UseVisualStyleBackColor = true;
+            this.btnEnvoyerOtp.UseVisualStyleBackColor = false;
             this.btnEnvoyerOtp.Click += new System.EventHandler(this.btnEnvoyerOtp_Click);
             // 
             // txtIdentifiant
             // 
-            this.txtIdentifiant.Location = new System.Drawing.Point(273, 42);
+            this.txtIdentifiant.Location = new System.Drawing.Point(360, 80);
             this.txtIdentifiant.Name = "txtIdentifiant";
-            this.txtIdentifiant.Size = new System.Drawing.Size(148, 22);
+            this.txtIdentifiant.Size = new System.Drawing.Size(200, 22);
             this.txtIdentifiant.TabIndex = 1;
             // 
             // lblIdentifiant
             // 
             this.lblIdentifiant.AutoSize = true;
-            this.lblIdentifiant.Location = new System.Drawing.Point(178, 48);
+            this.lblIdentifiant.Location = new System.Drawing.Point(200, 82);
             this.lblIdentifiant.Name = "lblIdentifiant";
             this.lblIdentifiant.Size = new System.Drawing.Size(63, 16);
             this.lblIdentifiant.TabIndex = 2;
@@ -69,7 +74,7 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(113, 147);
+            this.label1.Location = new System.Drawing.Point(200, 180);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(128, 16);
             this.label1.TabIndex = 3;
@@ -77,31 +82,31 @@
             // 
             // txtOtp
             // 
-            this.txtOtp.Location = new System.Drawing.Point(299, 147);
+            this.txtOtp.Location = new System.Drawing.Point(360, 178);
             this.txtOtp.Name = "txtOtp";
-            this.txtOtp.Size = new System.Drawing.Size(172, 22);
+            this.txtOtp.Size = new System.Drawing.Size(200, 22);
             this.txtOtp.TabIndex = 4;
             // 
             // txtNouveauMdp
             // 
-            this.txtNouveauMdp.Location = new System.Drawing.Point(299, 190);
+            this.txtNouveauMdp.Location = new System.Drawing.Point(360, 228);
             this.txtNouveauMdp.Name = "txtNouveauMdp";
             this.txtNouveauMdp.PasswordChar = '*';
-            this.txtNouveauMdp.Size = new System.Drawing.Size(172, 22);
+            this.txtNouveauMdp.Size = new System.Drawing.Size(200, 22);
             this.txtNouveauMdp.TabIndex = 5;
             // 
             // txtConfirmerMdp
             // 
-            this.txtConfirmerMdp.Location = new System.Drawing.Point(299, 243);
+            this.txtConfirmerMdp.Location = new System.Drawing.Point(360, 278);
             this.txtConfirmerMdp.Name = "txtConfirmerMdp";
             this.txtConfirmerMdp.PasswordChar = '*';
-            this.txtConfirmerMdp.Size = new System.Drawing.Size(172, 22);
+            this.txtConfirmerMdp.Size = new System.Drawing.Size(200, 22);
             this.txtConfirmerMdp.TabIndex = 6;
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(113, 196);
+            this.label2.Location = new System.Drawing.Point(200, 230);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(147, 16);
             this.label2.TabIndex = 7;
@@ -110,7 +115,7 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(113, 249);
+            this.label3.Location = new System.Drawing.Point(200, 280);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(163, 16);
             this.label3.TabIndex = 8;
@@ -118,18 +123,22 @@
             // 
             // btnReinitialiser
             // 
-            this.btnReinitialiser.Location = new System.Drawing.Point(174, 301);
+            this.btnReinitialiser.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(218)))), ((int)(((byte)(165)))), ((int)(((byte)(32)))));
+            this.btnReinitialiser.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnReinitialiser.ForeColor = System.Drawing.Color.Black;
+            this.btnReinitialiser.Location = new System.Drawing.Point(293, 340);
             this.btnReinitialiser.Name = "btnReinitialiser";
-            this.btnReinitialiser.Size = new System.Drawing.Size(213, 23);
+            this.btnReinitialiser.Size = new System.Drawing.Size(213, 30);
             this.btnReinitialiser.TabIndex = 9;
             this.btnReinitialiser.Text = "Réinitialiser";
-            this.btnReinitialiser.UseVisualStyleBackColor = true;
+            this.btnReinitialiser.UseVisualStyleBackColor = false;
             this.btnReinitialiser.Click += new System.EventHandler(this.btnReinitialiser_Click);
             // 
             // FormMotDePasseOublie
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.ControlBox = false;
             this.Controls.Add(this.btnReinitialiser);
@@ -146,7 +155,6 @@
             this.Text = "Mot de passe oublie";
             this.ResumeLayout(false);
             this.PerformLayout();
-
         }
 
         #endregion

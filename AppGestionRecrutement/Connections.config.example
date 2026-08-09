@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<connectionStrings>
+    <add name="BdRecrutementContext" 
+         connectionString="Server=localhost;Port=3306;Database=bdrecrutement;Uid=root;Pwd=VOTRE_MOT_DE_PASSE;SslMode=Disabled;CharSet=utf8;AllowPublicKeyRetrieval=True;" 
+         providerName="MySql.Data.MySqlClient" />
+    <add name="connBdRecrutement" 
+         connectionString="Server=localhost;Port=3306;Database=bdrecrutement;Uid=root;Pwd=VOTRE_MOT_DE_PASSE;SslMode=Disabled;CharSet=utf8;AllowPublicKeyRetrieval=True;" 
+         providerName="MySql.Data.MySqlClient" />
+</connectionStrings>

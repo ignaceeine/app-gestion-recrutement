@@ -1,19 +1,7 @@
-﻿using Org.BouncyCastle.Crypto.Generators;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Security.Cryptography;
-using System.Text;
-using System.Threading.Tasks;
-using BCrypt.Net;
+﻿using BCrypt.Net;
 
 namespace AppGestionRecrutement.Utils
 {
-    public class Helper
-    {
-
-    }
-
     public class CryptApp
     {
         // Hacher un mot de passe (génère automatiquement un sel unique à chaque fois)
@@ -25,7 +13,15 @@ namespace AppGestionRecrutement.Utils
         // Vérifier un mot de passe
         public static bool VerifyPassword(string password, string hashedPassword)
         {
-            return BCrypt.Net.BCrypt.Verify(password, hashedPassword);
+            try
+            {
+                return BCrypt.Net.BCrypt.Verify(password, hashedPassword);
+            }
+            catch (BCrypt.Net.SaltParseException)
+            {
+                // Le hash stocké n'est pas un hash BCrypt valide (ex: texte en clair, hash corrompu, ou hash généré par une autre implémentation)
+                return false;
+            }
         }
     }
 }

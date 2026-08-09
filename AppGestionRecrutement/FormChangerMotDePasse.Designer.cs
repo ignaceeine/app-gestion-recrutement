@@ -41,16 +41,16 @@
             // lblInfo
             // 
             this.lblInfo.AutoSize = true;
-            this.lblInfo.Location = new System.Drawing.Point(279, 19);
+            this.lblInfo.Location = new System.Drawing.Point(200, 30);
             this.lblInfo.Name = "lblInfo";
-            this.lblInfo.Size = new System.Drawing.Size(44, 16);
+            this.lblInfo.Size = new System.Drawing.Size(260, 16);
             this.lblInfo.TabIndex = 0;
-            this.lblInfo.Text = "label1";
+            this.lblInfo.Text = "Modifiez votre mot de passe ci-dessous.";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(79, 103);
+            this.label2.Location = new System.Drawing.Point(200, 90);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(128, 16);
             this.label2.TabIndex = 1;
@@ -58,32 +58,32 @@
             // 
             // txtAncienMdp
             // 
-            this.txtAncienMdp.Location = new System.Drawing.Point(282, 103);
+            this.txtAncienMdp.Location = new System.Drawing.Point(360, 88);
             this.txtAncienMdp.Name = "txtAncienMdp";
             this.txtAncienMdp.PasswordChar = '*';
-            this.txtAncienMdp.Size = new System.Drawing.Size(148, 22);
+            this.txtAncienMdp.Size = new System.Drawing.Size(200, 22);
             this.txtAncienMdp.TabIndex = 2;
             // 
             // txtNouveauMdp
             // 
-            this.txtNouveauMdp.Location = new System.Drawing.Point(282, 165);
+            this.txtNouveauMdp.Location = new System.Drawing.Point(360, 138);
             this.txtNouveauMdp.Name = "txtNouveauMdp";
             this.txtNouveauMdp.PasswordChar = '*';
-            this.txtNouveauMdp.Size = new System.Drawing.Size(148, 22);
+            this.txtNouveauMdp.Size = new System.Drawing.Size(200, 22);
             this.txtNouveauMdp.TabIndex = 3;
             // 
             // txtConfirmerMdp
             // 
-            this.txtConfirmerMdp.Location = new System.Drawing.Point(282, 237);
+            this.txtConfirmerMdp.Location = new System.Drawing.Point(360, 188);
             this.txtConfirmerMdp.Name = "txtConfirmerMdp";
             this.txtConfirmerMdp.PasswordChar = '*';
-            this.txtConfirmerMdp.Size = new System.Drawing.Size(148, 22);
+            this.txtConfirmerMdp.Size = new System.Drawing.Size(200, 22);
             this.txtConfirmerMdp.TabIndex = 4;
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(78, 168);
+            this.label3.Location = new System.Drawing.Point(200, 140);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(147, 16);
             this.label3.TabIndex = 5;
@@ -92,7 +92,7 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(81, 243);
+            this.label4.Location = new System.Drawing.Point(200, 190);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(163, 16);
             this.label4.TabIndex = 6;
@@ -100,18 +100,22 @@
             // 
             // btnValider
             // 
-            this.btnValider.Location = new System.Drawing.Point(267, 304);
+            this.btnValider.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(218)))), ((int)(((byte)(165)))), ((int)(((byte)(32)))));
+            this.btnValider.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnValider.ForeColor = System.Drawing.Color.Black;
+            this.btnValider.Location = new System.Drawing.Point(340, 260);
             this.btnValider.Name = "btnValider";
-            this.btnValider.Size = new System.Drawing.Size(75, 23);
+            this.btnValider.Size = new System.Drawing.Size(120, 35);
             this.btnValider.TabIndex = 7;
             this.btnValider.Text = "Valider";
-            this.btnValider.UseVisualStyleBackColor = true;
+            this.btnValider.UseVisualStyleBackColor = false;
             this.btnValider.Click += new System.EventHandler(this.btnValider_Click);
             // 
             // FormChangerMotDePasse
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.ControlBox = false;
             this.Controls.Add(this.btnValider);
@@ -127,7 +131,6 @@
             this.Load += new System.EventHandler(this.FormChangerMotDePasse_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
-
         }
 
         #endregion
